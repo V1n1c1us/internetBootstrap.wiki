@@ -15,4 +15,8 @@
 * Filosogia Mobile First
 
 ### ESTRUTURA
-```a```
+* Estrutura simples.
+* O pacote possui três tipos diferentes de arquivos(CSS, JS, FONTS).
+**CSS – Contém as folhas de estilo
+**JS – Contém o JavaScript 
+**FONTS – Contém as Fontes para os textos e os glyphicons
