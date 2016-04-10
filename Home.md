@@ -87,4 +87,30 @@
 ### TABELAS
 * Tabelas são chamados pela classe **.table**
 * As tabelas possuem vários tipos de estilos tais como, **.table-striped**(linhas listradas), **.table-borderead**(adiciona borda em toda tabela), **.table-hover**(foca a linha ao passar o mouse) e **.table-condensed**(adiciona borda apenas na parte inferior da linha).
-`<table class="table table-borderead"> </table>`
+
+* `<table class="table table-borderead">`
+*                        `<thead>`
+*                            `<tr>`
+*                                `<th>Nome</th>`
+*                                `<th>Sobrenome</th>`
+*                                `<th>Idade</th>`
+*                            `</tr>`
+*                        `</thead>`
+*                        `<tbody>`
+*                            `<tr>`
+*                                `<td>Nome</td>`
+*                                `<td>Sobrenome</td>`
+*                                `<td>Idade</td>`
+*                            `</tr>`
+*                            `<tr>`
+*                               `<td>Nome</td>`
+*                                `<td>Sobrenome</td>`
+*                                `<td>Idade</td>`
+*                            `</tr>`
+*                            `<tr>`
+*                                `<td>Nome</td>`
+*                                `<td>Sobrenome</td>`
+*                                `<td>Idade</td>`
+*                            `</tr>`
+*                        `</tbody>`
+*                    `</table>`
